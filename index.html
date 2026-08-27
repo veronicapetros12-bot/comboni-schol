@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comboni Senior Secondary School</title>
+  <style>
+    /* 2019 JIKA Core CSS Styling */
+    :root {
+      --primary: #0f172a;
+      --accent: #f59e0b;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-dim: #94a3b8;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: var(--primary); color: var(--text); line-height: 1.6; }
+
+    /* Header & Logo */
+    header {
+      background-color: #020617;
+      padding: 1rem 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--accent);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand svg { width: 45px; height: 45px; fill: var(--accent); }
+    .brand h1 { font-size: 1.25rem; font-weight: 700; color: #fff; letter-spacing: 0.5px; }
+
+    nav a { color: var(--text-dim); text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+    nav a:hover { color: var(--accent); }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem;
+      background: linear-gradient(180deg, rgba(2,6,23,0.8) 0%, rgba(15,23,42,1) 100%);
+    }
+    .hero h2 { font-size: 2.5rem; margin-bottom: 10px; color: var(--accent); }
+    .hero p { color: var(--text-dim); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+    /* Main Content Sections */
+    .container { max-width: 1000px; margin: 0 auto; padding: 2rem 1rem; }
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+    }
+    .card h3 { font-size: 1.5rem; margin-bottom: 1rem; color: var(--accent); border-left: 4px solid var(--accent); padding-left: 10px; }
+
+    /* Contact Details Grid */
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .info-item { background: #0f172a; padding: 1rem; border-radius: 6px; border: 1px solid #334155; }
+
+    footer { text-align: center; padding: 2rem; background: #020617; color: var(--text-dim); margin-top: 2rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <!-- Header & School Logo -->
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM3.82 9L12 4.54 20.18 9 12 13.46 3.82 9zM5 13.25v3.5C5 18.55 8.13 20 12 20s7-1.45 7-3.25v-3.5l-7 3.82-7-3.82z"/>
+      </svg>
+      <h1>Comboni Senior Secondary School</h1>
+    </div>
+    <!-- CORRECT WAY (Routes to the new page) -->
+<nav>
+  <a href="index.html" class="active">Home</a>
+  <a href="contact.html">Contact Us</a>
+</nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Excellence, Discipline & Innovation</h2>
+    <p>Empowering students with strong academic foundations and modern technical skills.</p>
+  </section>
+
+  <div class="container">
+    <!-- About Section -->
+    <section id="about" class="card">
+      <h3>About Our School</h3>
+      <p>Comboni Senior Secondary School is dedicated to fostering high academic standards, ethical discipline, and practical innovation. Founded on strong principles of leadership, our institution empowers students with modern knowledge ranging from core humanities to advanced practical tech integration.</p>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="card">
+      <h3>Academic Programs</h3>
+      <div class="info-grid">
+        <div class="info-item">
+          <h4>Natural Sciences</h4>
+          <p>Comprehensive physics, chemistry, and mathematics programs focused on analytical thinking.</p>
+        </div>
+        <div class="info-item">
+          <h4>Technology & Coding</h4>
+          <p>Practical practical lab sessions teaching web fundamentals, logic, and modern software development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card">
+      <h3>School Information</h3>
+      <p>For inquiries, admissions, or office details, reach out below:</p>
+      <div class="info-grid">
+        <div class="info-item">
+          <strong>Location:</strong> Main Campus
+        </div>
+        <div class="info-item">
+          <strong>Certification:</strong> Comboni Summer Camp 2026
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Comboni Senior Secondary School | Final Certification Submission</p>
+  </footer>
+
+</body>
+</html>
